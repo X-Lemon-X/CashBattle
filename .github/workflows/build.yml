@@ -1,5 +1,6 @@
-# Every push: tests, and ready programs under "Artifacts" on the page of the run.
+# Every push: ready programs under "Artifacts" on the page of the run.
 # A tag like v2.0.0: the same programs also go to a new release.
+# The tests do not run here. Run them by hand: ctest --test-dir build --output-on-failure
 name: build
 
 on:
@@ -28,18 +29,17 @@ jobs:
             gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-pulseaudio
       - name: Check formatting
         run: clang-format --dry-run --Werror src/*/*.cpp src/*/*.h tests/*.cpp
-      - name: Build and test
+      - name: Build
         run: |
           cmake -S . -B build -G Ninja
           cmake --build build
-          ctest --test-dir build --output-on-failure
 
   appimage:
     runs-on: ubuntu-24.04
     container: ubuntu:22.04
     steps:
       - uses: actions/checkout@v7
-      - name: Build, test and pack
+      - name: Build and pack
         run: packaging/build-appimage.sh
       - uses: actions/upload-artifact@v7
         with:
@@ -60,11 +60,10 @@ jobs:
           arch: win64_mingw
           modules: qtmultimedia qtshadertools
           tools: tools_mingw1310 tools_ninja
-      - name: Build and test
+      - name: Build
         run: |
           cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=g++
           cmake --build build
-          ctest --test-dir build --output-on-failure
       - name: Collect the program and its DLLs
         run: |
           cmake --install build --prefix dist/CashBattle

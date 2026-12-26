@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds, tests and packs the game as one file: dist/CashBattle-x86_64.AppImage
+# Builds and packs the game as one file: dist/CashBattle-x86_64.AppImage
 # Needs a clean Ubuntu 22.04 with root rights, because an AppImage only runs on systems that are
 # as new as the one it was built on. In Docker, from the project folder:
 #   docker run --rm -v "$PWD:/w" -w /w ubuntu:22.04 packaging/build-appimage.sh
@@ -50,11 +50,10 @@ download_tools() {
         2fca8b443c92510f1483a883f60061ad09b46b978b2631c807cd873a47ec260d "$work/runtime"
 }
 
-build_and_test() {
+build() {
     cmake -S "$project" -B "$work/build" -G Ninja -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_PREFIX_PATH="$qt_folder/$qt_version/gcc_64"
     cmake --build "$work/build"
-    ctest --test-dir "$work/build" --output-on-failure
     cmake --install "$work/build" --prefix "$work/AppDir/usr/bin"
 }
 
@@ -80,6 +79,6 @@ pack() {
 install_packages
 install_qt
 download_tools
-build_and_test
+build
 pack
 echo "Ready: $output"

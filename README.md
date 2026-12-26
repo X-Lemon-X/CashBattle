@@ -222,7 +222,7 @@ Open Notepad, write, save as `.txt` (UTF-8). Done.
 
 Tests: `ctest --test-dir build --output-on-failure`
 
-**New release:** push a tag, and GitHub builds, tests and publishes the downloads by itself.
+**New release:** push a tag, and GitHub builds and publishes the downloads by itself. It does not run the tests, so run them first.
 ```bash
 git tag v2.0.0
 git push origin v2.0.0

@@ -2,6 +2,10 @@
 
 Newest first. One entry per decision: what, why, and where it is described.
 
+## 2026-12-26 — No tests on GitHub
+
+- **The GitHub build does not run the tests.** Why: requested by the owner. The `ui` test gets stuck on the Windows machine of GitHub and blocked the release. The tests stay in the project and are run by hand before a release.
+
 ## 2026-12-26 — Old app removed, party questions as examples
 
 - **The folder `old/` is deleted.** Why: requested by the owner. The code stays in the git history (commit `66825b5`).
