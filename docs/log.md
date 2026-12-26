@@ -35,8 +35,10 @@ linked pages; this file is the short version.
 - Removed `old/`. Added `questions/konar-pl.txt`, made from the three own files without repeats and without questions about people.
 - Local packages used to include every file from `questions/`, also the private ones. Fixed.
 
+- First run on GitHub: the Ubuntu and AppImage jobs passed. The Windows job got stuck in the `ui` test. Probable cause, not proven: the test drew with the graphics card on a machine without a display. It now draws in software, as in the Wine check, and every test has a limit of 120 s.
+
 **Next**
-- Push the branch, check the workflow on GitHub, then push the first tag. The download links in the README work only after the first release.
+- Check that the Windows job passes on GitHub, then push the tag again. The download links in the README work only after the first release.
 - Try the app on the real projector.
 - Decide which version of the repeated questions to keep.
 

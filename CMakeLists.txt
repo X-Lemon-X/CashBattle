@@ -69,7 +69,11 @@ qt_add_executable(test_ui tests/test_ui.cpp ${APP_SOURCES})
 add_screens(test_ui)
 target_link_libraries(test_ui PRIVATE Qt6::Test)
 add_test(NAME ui COMMAND test_ui)
-set_tests_properties(ui PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+# Without a display there may be no usable graphics card either, so draw in software.
+set_tests_properties(ui PROPERTIES
+    ENVIRONMENT "QT_QPA_PLATFORM=offscreen;QT_QUICK_BACKEND=software")
+# A stuck test must fail, not block the build for half an hour.
+set_tests_properties(questions game texts ui PROPERTIES TIMEOUT 120)
 
 install(TARGETS CashBattle RUNTIME DESTINATION .)
 # Listed one by one: the folder may also hold private question files.
