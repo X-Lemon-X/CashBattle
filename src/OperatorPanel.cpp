@@ -28,19 +28,26 @@ QStatePanel::QStatePanel (QWidget * parent,QStatePanelLocInterface * loc, QFont 
 }
 
 void QStatePanel::refresh(state current_state, bool is_any_team_va_banque) {
-    qstates[0]->setStyleSheet("QLabel {background-color : lightgrey; color : black; }");
-    qstates[1]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::idle ? "white":"lightgrey")+"; color : black; }");
-    qstates[2]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::punishment ? "white":"lightgrey")+"; color : black; }");
-    qstates[3]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::category ? "white":"lightgrey")+"; color : black; }");
-    qstates[4]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::extra_pot ? "white":"lightgrey")+"; color : black; }");
-    qstates[5]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::tip_buy ? "white":"lightgrey")+"; color : black; }");
-    qstates[6]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::start_lic ? "white":"lightgrey")+"; color : black; }");
-    qstates[7]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::lic && !is_any_team_va_banque ? "white":"lightgrey")+"; color : black; }");
-    qstates[8]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::lic && is_any_team_va_banque ? "white":"lightgrey")+"; color : black; }");
-    qstates[9]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::sold ? "white":"lightgrey")+"; color : black; }");
-    qstates[10]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::music_question ? "white":"lightgrey")+"; color : black; }");
-    qstates[11]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::question ? "white":"lightgrey")+"; color : black; }");
-    qstates[12]->setStyleSheet("QLabel {background-color :"+QString(current_state == state::end ? "white":"lightgrey")+"; color : black; }");
+    const bool active[] = {
+        false,
+        current_state == state::idle,
+        current_state == state::punishment,
+        current_state == state::category,
+        current_state == state::extra_pot,
+        current_state == state::tip_buy,
+        current_state == state::start_lic,
+        current_state == state::lic && !is_any_team_va_banque,
+        current_state == state::lic && is_any_team_va_banque,
+        current_state == state::sold,
+        current_state == state::music_question,
+        current_state == state::question,
+        current_state == state::end
+    };
+    qstates[0]->setStyleSheet("QLabel { background-color : transparent; color : #e6e8ee; font-weight : bold; }");
+    for (size_t i = 1; i < qstates.size(); ++i)
+        qstates[i]->setStyleSheet(active[i]
+            ? "QLabel { background-color : #3b82f6; color : white; border-radius : 10px; padding : 4px; }"
+            : "QLabel { background-color : transparent; color : #6b7280; padding : 4px; }");
 }
 
 QButtonDesc::QButtonDesc(QWidget * parent, QFont font, double scale) : QWidget(parent) {
@@ -80,9 +87,9 @@ QButtonDescGroup::QButtonDescGroup(QWidget * parent, QButtonDescGroupLocInterfac
     qdesc->setAlignment(Qt::AlignCenter);
     qdesc->setFont(font);
     mainlayout->addWidget(qdesc);
-    qbuttons.push_back(new QButtonDesc(this,font,style()->standardIcon(QStyle::SP_ArrowUp),scale));
-    qbuttons.push_back(new QButtonDesc(this,font,style()->standardIcon(QStyle::SP_ArrowDown),scale));
-    qbuttons.push_back(new QButtonDesc(this,font,style()->standardIcon(QStyle::SP_DialogOkButton),scale));
+    qbuttons.push_back(new QButtonDesc(this,font,QString::fromUtf8("▲"),scale));
+    qbuttons.push_back(new QButtonDesc(this,font,QString::fromUtf8("▼"),scale));
+    qbuttons.push_back(new QButtonDesc(this,font,QString::fromUtf8("✔"),scale));
     qbuttons.push_back(new QButtonDesc(this,font,QString("P"),scale));
     qbuttons.push_back(new QButtonDesc(this,font,QString("E"),scale));
     qbuttons.push_back(new QButtonDesc(this,font,QString("Z"),scale));
@@ -314,43 +321,43 @@ OperatorQuestionInfo::OperatorQuestionInfo(QWidget * parent, OperatorQuestionInf
     layout = new QVBoxLayout(this);
     flay = new QHBoxLayout(this);
     ismusic = new QLabel(this);
-    ismusic->setStyleSheet("QLabel {background-color : grey; color : black; }");
+    ismusic->setStyleSheet("QLabel { background-color : #2a2d35; color : #e6e8ee; border-radius : 10px; padding : 8px; }");
     ismusic->setWordWrap(true);
     ismusic->setFont(font);
     ismusic->setAlignment(Qt::AlignCenter);
 
     qquestion_nr = new QLabel(this);
-    qquestion_nr->setStyleSheet("QLabel {background-color : grey; color : black; }");
+    qquestion_nr->setStyleSheet("QLabel { background-color : #2a2d35; color : #e6e8ee; border-radius : 10px; padding : 8px; }");
     qquestion_nr->setWordWrap(true);
     qquestion_nr->setFont(font);
     qquestion_nr->setAlignment(Qt::AlignCenter);
 
     qquestion = new QLabel(this);
-    qquestion->setStyleSheet("QLabel {background-color : grey; color : black; }");
+    qquestion->setStyleSheet("QLabel { background-color : #2a2d35; color : #e6e8ee; border-radius : 10px; padding : 8px; }");
     qquestion->setWordWrap(true);
     qquestion->setFont(font);
     qquestion->setAlignment(Qt::AlignCenter);
 
     qanswer = new QLabel(this);
-    qanswer->setStyleSheet("QLabel {background-color : green; color : black; }");
+    qanswer->setStyleSheet("QLabel { background-color : #16a34a; color : white; border-radius : 10px; padding : 8px; }");
     qanswer->setWordWrap(true);
     qanswer->setFont(font);
     qanswer->setAlignment(Qt::AlignCenter);
 
     qtip1 = new QLabel(this);
-    qtip1->setStyleSheet("QLabel {background-color : red; color : black; }");
+    qtip1->setStyleSheet("QLabel { background-color : #dc2626; color : white; border-radius : 10px; padding : 8px; }");
     qtip1->setWordWrap(true);
     qtip1->setFont(font);
     qtip1->setAlignment(Qt::AlignCenter);
 
     qtip2 = new QLabel(this);
-    qtip2->setStyleSheet("QLabel {background-color : red; color : black; }");
+    qtip2->setStyleSheet("QLabel { background-color : #dc2626; color : white; border-radius : 10px; padding : 8px; }");
     qtip2->setWordWrap(true);
     qtip2->setFont(font);
     qtip2->setAlignment(Qt::AlignCenter);
 
     qtip3 = new QLabel(this);
-    qtip3->setStyleSheet("QLabel {background-color : red; color : black; }");
+    qtip3->setStyleSheet("QLabel { background-color : #dc2626; color : white; border-radius : 10px; padding : 8px; }");
     qtip3->setWordWrap(true);
     qtip3->setFont(font);
     qtip3->setAlignment(Qt::AlignCenter);
@@ -370,10 +377,10 @@ OperatorQuestionInfo::OperatorQuestionInfo(QWidget * parent, OperatorQuestionInf
 void OperatorQuestionInfo::replace_question(const Question & q) {
     if (q.is_musical_q()) {
         ismusic->setText(loc->strMusical());
-        ismusic->setStyleSheet("QLabel {background-color : orange; color : black; }");
+        ismusic->setStyleSheet("QLabel { background-color : #f59e0b; color : #111318; border-radius : 10px; padding : 8px; }");
     } else {
         ismusic->setText(loc->strRegular());
-        ismusic->setStyleSheet("QLabel {background-color : grey; color : black; }");
+        ismusic->setStyleSheet("QLabel { background-color : #2a2d35; color : #e6e8ee; border-radius : 10px; padding : 8px; }");
     }
     qquestion_nr->setText(QString::number(gengine->get_question_nr())+"/"+QString::number(gengine->get_all_question_nr()));
     qquestion->setText(QString::fromStdString(q.get_question()));
@@ -392,7 +399,7 @@ void OperatorQuestionInfo::replace_question(const Question & q) {
 
 void OperatorQuestionInfo::clear() {
     ismusic->clear();
-    ismusic->setStyleSheet("QLabel {background-color : grey; color : black; }");
+    ismusic->setStyleSheet("QLabel { background-color : #2a2d35; color : #e6e8ee; border-radius : 10px; padding : 8px; }");
     qquestion_nr->setText(QString::number(gengine->get_question_nr())+"/"+QString::number(gengine->get_all_question_nr()));
     qquestion->clear();
     qanswer->clear();
@@ -413,7 +420,12 @@ OperatorPanel::OperatorPanel(OperatorPanelLocInterface * localization, GameWindo
         gwindow(_gwindow), 
         gengine(_gengine) 
 {
-    this->setStyleSheet("QWidget { background-color : lightgrey;}");
+    this->setStyleSheet(
+        "QWidget { background-color : #1b1d23; color : #e6e8ee; }"
+        "QPushButton { background-color : #2a2d35; color : white; border : 1px solid #3a3e48; border-radius : 10px; }"
+        "QPushButton:hover { background-color : #343844; border-color : #3b82f6; }"
+        "QPushButton:pressed { background-color : #3b82f6; }"
+        "QPushButton:disabled { background-color : #20232a; color : #4b5160; border-color : #2a2d35; }");
     
     QFont font("Arial",20*scale);
 
