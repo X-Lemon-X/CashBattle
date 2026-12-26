@@ -40,7 +40,7 @@ F11 moves the players window to the first display that the judge window is not o
 ## Build and packages
 `run.sh` installs the Ubuntu 24.04 packages, builds in `build/` and starts the app.
 
-`.github/workflows/build.yml` runs on every push. It does not run the tests (see [decisions](../decisions.md)). A tag `v*` also publishes a release with the three files:
+`.github/workflows/build.yml` runs for a `v*` tag, a pull request, or when started by hand on the Actions page. It does not run the tests (see [decisions](../decisions.md)). Only a tag publishes a release, with these three files:
 
 | File | Made by | Notes |
 |---|---|---|
