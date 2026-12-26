@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=CashBattle
+Comment=The quiz show for your party
+Comment[pl]=Teleturniej na imprezę
+Exec=CashBattle
+Icon=cashbattle
+Categories=Game;
+Terminal=false

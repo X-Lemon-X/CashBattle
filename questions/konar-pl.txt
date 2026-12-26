@@ -1,0 +1,555 @@
+// Questions from a KoNaR party. Some are inside jokes of the club.
+
+# Budowa
+
+? Którego koloru kask zakłada kierownik budowy
++ Biały
+- Orcha
+- Niebieski
+- Czerwony
+
+? Za co odpowiada czerwony kask na budowie?
++ Praktykant
+- Operator Maszyn
+- Konserwator powierzchni płaskich
+- Architekt
+
+? Do czego służy "gruszka"?
++ Do robienia betonu
+- Do wygładzania powierzchni
+- Do cięcia
+- Do wytwarzania klinkieru
+
+? Za pomocą młota pneumatycznego można
++ Kruszyć powierzchnie
+- Wbić gwoździa
+- ogłuszyć pracowników budowlnych
+- Zmierzyć poziom
+
+? Która firma jest znana z produkcji żółtych wozideł przegubowych
++ Volvo
+- Fiat
+- Mitsubishi
+- Tatra
+
+? Żeby dowiedzieć się co się buduje na budowie trzeba przeczytać
++ Tablicę informacyjną
+- Tablicę znamionową
+- Tablicę Mnożenia
+- Tablicę kredową
+
+? Do wywozu jakie materiały przewaznie wywozi się kontenerem typu "mulda"?
++ Gruz
+- Torf
+- Piach
+- Paliwo
+
+? Czego budowlaniec używa, żeby wykopać dół?
++ Szpadla
+- Szufle
+- Motyki
+- Cepa
+
+? Do czego służą krzyżyki w robotach wykończeniowych?
++ Do poziomowania płytek
+- Do krzyżowania kabli
+- Do równego wylewania wylewki
+- Do zaznaczania nierównych ścian
+
+? Jaka maszyna służy do budowy wieżowców i wysokich budynków?
++ Żuraw
+- Czapla
+- Pelikan
+- Bocian
+
+? Jaka jest największa koparka na świecie?
++ Koparka odkrywkowa Bagger 288
+- Koparka Hydrauliczna Caterpillar 6090FS
+- Koparka linowa Big Muskie
+- Koparka do robót ziemnych APS KME08
+
+? Który budynek jest najwyższy w Polsce?
++ Varso Tower
+- Pałac Kultury i Nauki
+- Złota 44
+- Sky Tower we Wrocławiu
+
+? Co na budowie oznacza "fajrant"?
++ Koniec pracy
+- Ognisko z resztek szalunku
+- Przerwę na papierosa
+- Odbiór techniczny
+
+? Ile mniej więcej waży metr sześcienny betonu?
++ Około 2,4 tony
+- Około 500 kg
+- Około 1 tony
+- Około 7,8 tony
+
+? Dlaczego Krzywa Wieża w Pizie jest krzywa?
++ Bo stoi na zbyt miękkim gruncie
+- Bo tak ją zaprojektowano dla turystów
+- Bo przechyliło ją trzęsienie ziemi
+- Bo majster powiedział, że na oko jest prosto
+
+# Mechanika
+
+? Jaki jest główny cel smarowania łożysk
++ Zmniejszenie tarcia i zwiększenie żywotności
+- Poprawa przewodności cieplnej
+- Ułatwienie montażu w trudno dostępnych miejscach
+- Zabezpieczenie przed chłodziwem
+
+? Które z poniższych urządzeń nie jest używane do cięcia metalu
++ szlifieka taśmowa
+- Frezarka
+- Tokarka
+- Szlifierka kątów
+
+? Jakie jest najlepsze narzędzie ręczne do trasowania otworów
++ Punktak
+- Rysik
+- Piła taśmowa
+- Frezarka
+
+? jakie narzędzie służy do ręcznego gwintowania otworów
++ Narzynka
+- Imadło
+- Przecinak
+- Tokarka
+
+? Jakie narzędzie użyjesz, aby naprawić zegar słoneczny wykonany z żelbetonu, gdy jego cień zacznie pokazywać wczoraj?
++ Klucz francuzki zanurzony w strumieniu czasu
+- Śrubokręt który śpiewa przy każdym obrocie
+- Młotek który zmienia kolor w zależności od fazy
+- Imadlo które potrafi zatrzymać wspomniania w stali
+
+? Co to jest moment obrotowy
++ Siła działającą na obrót
+- Pomiar długości śruby
+- Ciśnienie wywierane na powierzchnię
+- Predkosc obrotowa narzędzia
+
+? Jakie narzędzie stosuje się do usuwania zadziorów
++ Fazownik
+- Frezarka
+- Piła taśmową
+- Gwintownik
+
+? Jaką funkcję pełni tokarka, która podczas pracy opowiada historie o zagubionych narzędziach?
++ Zamiast metalu toczy wspomnienia
+- Zmienia metal w ciszę
+- Tworzy wały, które wirują w przeszłość
+- Obrabia materiały wyłącznie w wyobraźni
+
+? Do jakiego materiału wykorzystuje się wiertła to drewna
++ Drewno
+- Stal konstrukcyjna
+- Ceramika
+- Polimery
+
+? Jaki gwint ma lewy pedał w rowerze?
++ Lewy
+- Prawy
+- Zależy od producenta
+- Pedały się nie wkręcają, tylko wciskają
+
+? Co oznacza "M8" przy śrubie?
++ Gwint metryczny o średnicy 8 mm
+- Śrubę o długości 8 cm
+- 8 zwojów na cal
+- Śrubę z klasą wytrzymałości 8
+
+? Według inżynierskiej mądrości: jeśli coś się rusza, a nie powinno, używasz...
++ Szarej taśmy
+- WD-40
+- Młotka
+- Gwarancji
+
+? Ile kilowatów ma jeden koń mechaniczny?
++ Około 0,74 kW
+- Dokładnie 1 kW
+- Około 1,36 kW
+- Zależy od konia
+
+# Elektryka
+
+? Co oznacza kolor zielono-żółty przewodu?
++ uziemienie
+- faza
+- zero
+- neutralny
+
+? Jakie jest prawo Ohma?
++ U=I*R
+- P=I*U
+- R=U/I
+- I=U/R
+
+? Jaki prąd płynie w sieci domowej?
++ przemienny
+- stały
+- pulsujący
+- skokowy
+
+? Jak nazywa się podstawowa metoda ochrony przed porażeniem?
++ izolacja
+- uziemienie
+- wyłącznik różnicowoprądowy
+- zabezpieczenie termiczne
+
+? Jaka funkcja pełni bezpiecznik?
++ ochrona przed przeciążeniem
+- zasilanie
+- stabilizacja napięcia
+- zmiana napięcia
+
+? Jaki kolor ma przewód fazowy?
++ dowolny poza specjalnymi
+- niebieski
+- zielono-żółty
+- czarny
+
+? Co mierzy woltomierz?
++ napięcie
+- prąd
+- opór
+- moc
+
+? Jakie jest standardowe napięcie w gniazdku w Polsce?
++ 230V
+- 110V
+- 220V
+- 12V
+
+? Co oznacza symbol L na schemacie?
++ faza
+- neutralny
+- lewo
+- masa
+
+? Co jest dobrym przewodnikiem elektrycznym?
++ miedź
+- plastik
+- H2O
+- drewno
+
+? Jak działa wyłącznik różnicowoprądowy?
++ wykrywa różnicę prądów
+- wykrywa przeciążenie
+- obniża napięcie
+- stabilizuje prąd
+
+? Co zabezpiecza przed porażeniem prądem?
++ wyłącznik różnicowy
+- woltomierz
+- przekaźnik
+- bezpiecznik
+
+? Dlaczego ptak siedzący na przewodzie wysokiego napięcia nie ginie?
++ Bo między jego nogami nie ma różnicy potencjałów
+- Bo pióra są izolatorem
+- Bo ptaki mają gumowe łapki
+- Bo w dzień przewody są wyłączone
+
+? Kto wygrał "wojnę prądów"?
++ Tesla i Westinghouse, czyli prąd przemienny
+- Edison, czyli prąd stały
+- AC/DC
+- Nikt, bo wszyscy dostali w końcu kopa
+
+? Jakie napięcie potrafi wytworzyć węgorz elektryczny?
++ Nawet ok. 600-800 V
+- Około 12 V
+- Dokładnie 230 V
+- 5 V, jak ładowarka USB
+
+? Co podaje się w amperogodzinach (Ah)?
++ Ładunek, czyli pojemność akumulatora
+- Moc
+- Napięcie
+- Czas pracy elektryka na budowie
+
+# KoNaR
+
+? Ile trwała najdłuższa seminarka?
++ 6h
+- 3
+- 4
+- 5
+
+? Dlaczego koło nie dostało Koła Strategicznego w zeszłym roku?
++ Bo nie jesteśmy z mechanicznego
+- Bo nie było AI w nazwie
+- Nie mamy publikacji
+- Cerber jest za mało medialny
+
+? Ile jest dinozaurów jest na tegorocznej limbie?
++ 3
+- 12
+- 1
+- 5
+
+? Ile porjektów pojechało na KoKoSa?
++ 51
+- 52
+- 67
+- 69
+
+? Ile kasy poszło na Chiny?
++ Chuj wie, spłakali się
+- 10 000
+- 17 000
+- 22 500
+
+? Ile kasy da Castorama na nową podłoge?
++ Cały tir ale nie więcej
+- 20 000
+- 10 000
+- nie da nam nic
+
+? Ile razy rakieciarze padli ofiarą pranków konarowiczów?
++ 4
+- 3
+- 1
+- to tajemnica
+
+? Co stało się POD Robotic Areną?
++ Drifty Melexem
+- Wypadek z udziałem drona
+- Multipleksowanie minionów
+- Scamowanie sponsorów
+
+? O ile PLN wzbogacił się KoNaR po oddaniu puszek kaucyjnych?
++ 60PLN
+- 38,50PLN
+- automat sie popsul
+- sklep nie przyjął puszek
+
+? Dla kogo jest dedykowany kalendarz w piwnicy?
++ Dla Mechaników
+- Dla Kobiet
+- Dla szczurów
+- dla polibudy
+
+# Projekty
+
+? Ile funkcji miał kibel w chinach?
++ 1
+- 2
+- 3
+- 4
+
+? Które miejsce zajął Nomad w chinach?
++ Chuj wie ale mówimy że 2
+- Dostali wyróżnienie
+- 8
+- 4
+
+? Czym jest maskotka Sarah?
++ Panda ruda
+- Panda czerwona
+- Kot Brytyjski
+- Szczur
+
+? Jakiego koloru jest żagiel w projekcie PassAt
++ rgb(255, 132, 0)
+- #00000088
+- RGB
+- #686868
+
+? Jaki jest budżet projektu Nomad?
++ 0zł
+- 24 000zł
+- 49 000
+- 120 600zł
+
+? Ile waży Nomad?
++ 67kg
+- 28kg
+- 44kg
+- 72kg
+
+? Jaki silnik jest w sterze PassAta
++ Silnik Krokowy
+- Bldc
+- 3 fazowy Asynchroniczny
+- DC
+
+? W jakim języku Nie była napisany soft do Ariadny?
++ C#
+- Python
+- C++
+- Rust
+
+? Czy Passat jest wodoodporny
++ To zależy
+- Tak
+- Nie
+- Był wodoodporny ale już nie jest
+
+? W czym jest napisany soft do Hefajstosa?
++ Klaudiusz
+- ArduinoIDE
+- StmCubeIDE
+- NeoVim
+
+? W jakim języku pisany jest Nomad?
++ C++
+- Python
+- Bash
+- Rust
+
+? Jaki element Hefajstosa działa?
++ Kruszarka
+- HMI dla przedszkolaków
+- Biturbo
+- Hefajstos
+
+? Kto wygrał wojnę kutasianą w piwnicy?
++ Porozumienie stron
+- Nomad
+- Hefajstos
+- PassAt
+
+? Czy BetCon działa?
++ Tak - patrz KOKOS
+- Nie
+- Nie ma takiego projektu
+- Może jutro
+
+? Co pełni rolę elektroniki w BetConie?
++ Moduł cegły
+- Ardudindo
+- Jeszcze nie wiadomo
+- Jetson Orin Nano Super 8GB
+
+? Ile mamy działających drukarek 3D w kole?
++ 4,5
+- 4
+- 3
+- 2
+
+? Co Nomad zjadł niedobrego 1 dnia w Pekinie?
++ Uszy świni
+- Psa
+- Kaczkę po pekińsku
+- Krewetki
+
+? Czy Passat dopłynął?
++ tak kurierem
+- rabini są niezdecydowani
+- Passat zwiedza dno Atlantyku
+- to wszystko to fejk i pojechali na wakacje
+
+# Software
+
+? Jaki jest najlepszy jezyk programowani na świecie?
++ C++
+- Python
+- C
+- Rust
+
+? Co zwróci podany kod ::cout << (1 + 2 > 3 ? 3 : 9) << std::endl
++ 9
+- 10
+- 3
+- Nie skompiluje się
+
+? Ile wynosi 0.1 + 0.2 w większości języków programowania?
++ 0.30000000000000004
+- 0.3
+- 0.29999999999999999
+- NaN
+
+? Co w 1947 roku znaleziono w komputerze Harvard Mark II, co spopularyzowało słowo "bug"?
++ Ćmę
+- Karalucha
+- Mysz
+- Śpiącego stażystę
+
+? Jak wyjść z Vima bez zapisywania zmian?
++ :q!
+- Ctrl+C
+- Alt+F4
+- Nie da się, trzeba kupić nowy komputer
+
+? Co oznacza kod HTTP 418?
++ I'm a teapot
+- Not Found
+- Server on fire
+- Too Many Coffee Requests
+
+? Co robi "sudo rm -rf / --no-preserve-root"?
++ Usuwa wszystko z dysku
+- Przyspiesza Linuxa
+- Czyści cache przeglądarki
+- Instaluje Rusta
+
+# Fantastyka
+
+? Ile części wiedźmina napisał Sapkowski? (wliczając zbiory opowiadań)
++ 10
+- 7
+- 12
+- 5
+
+? Kto zebrał Sinmalirion
++ Córka Tolkiena
+- Tolkien
+- Brat Tolskiena
+- Fani
+
+? Jak nazywał się pierścien, który Bilbo znalazł w jaskini?
++ Jedyny Pierścień
+- Pierścień Mocy
+- Pierścień Niewidzialności
+- Pierścień Władzy
+
+? Jakim spellem Wiedźmini posługują się w walce z potworami?
++ Igni
+- Fireball
+- Płomień
+- FirePunch
+
+? Jak nazywało się stworzenie pilnujące skarbów pod Samotną Górą w "Hobbicie"?
++ Smaug
+- Alduin
+- Dragon
+- Glaurung
+
+? Jak nazywa się stolica Westeros w "Grze o tron"?
++ Królewska Przystań
+- Winterfell
+- Casterly Rock
+- Oldtown
+
+? Kto z drużyny pierścienia walczy toporem?
++ Gimli
+- Bilbo
+- Aragorn
+- Frodo
+
+? Ile lat skończył Bilbo na przyjęciu na początku "Władcy Pierścieni"?
++ 111
+- 99
+- 100
+- 142
+
+? Jaka jest odpowiedź na wielkie pytanie o życie, wszechświat i całą resztę?
++ 42
+- 7
+- 69
+- To zależy
+
+? Co według piosenki z serialu "Wiedźmin" należy dać Wiedźminowi?
++ Grosza
+- Piwo
+- Płotkę
+- Święty spokój
+
+? Jakiego koloru miecz świetlny miał Mace Windu?
++ Fioletowego
+- Zielonego
+- Czerwonego
+- Niebieskiego
